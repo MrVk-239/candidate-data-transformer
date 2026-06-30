@@ -1,0 +1,4 @@
+name,email,phone,location,headline,skills
+John Doe,john.doe@gmail.com,(415) 555-1234,San Francisco CA,Backend Engineer,"Python,C++,Docker"
+Jane Smith,jane@example.com,+1 212-555-1234,New York,ML Engineer,"Python,TensorFlow,PyTorch"
+Alex Brown,,5551234567,Austin TX,Software Engineer,"Java,Spring,Docker"

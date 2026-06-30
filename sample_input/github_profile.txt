@@ -1,0 +1,16 @@
+Name: Sarah Chen
+
+Headline: Full Stack Engineer
+
+Location: Seattle, WA
+
+Skills:
+TypeScript
+React
+Node.js
+PostgreSQL
+Docker
+Kubernetes
+
+GitHub:
+https://github.com/sarahchen

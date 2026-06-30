@@ -1,0 +1,14 @@
+{
+  "fields": [
+    "full_name",
+    "emails",
+    "phones",
+    "skills",
+    "links"
+  ],
+  "rename": {
+    "full_name": "name"
+  },
+  "exclude_confidence": true,
+  "on_missing": "null"
+}
